@@ -37,9 +37,9 @@
 
 ## 01 — PROFILE
 
-I am a Software Engineering student at Islamic University of Technology (IUT), focused on software development, programming, and building meaningful digital solutions.
+I am a Software Engineering student at Islamic University of Technology (IUT), focused on software development, programming and building meaningful digital solutions.
 
-My interests span application development, problem-solving, emerging technologies, and creative software engineering.
+My interests span application development, problem-solving, emerging technologies and creative software engineering.
 
 ---
 
