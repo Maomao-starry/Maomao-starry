@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- CINEMATIC NATURE GIF -->
-<img src="YOUR_NATURE_GIF_URL" width="100%" alt="Ocean, forest, desert and polar landscapes"/>
+<img src="./nature-banner.gif" width="100%" alt="Ocean, forest, desert and polar landscapes"/>
 
 <br/>
 
@@ -25,11 +25,6 @@
 
 ---
 
-<div align="center">
-
-` OCEAN ` ━━━━━━━━━ ` LAND ` ━━━━━━━━━ ` ICE ` ━━━━━━━━━ ` DUNES `
-
-</div>
 
 ## Ⅰ.  ABOUT
 
